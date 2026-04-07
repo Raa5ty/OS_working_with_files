@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FileInfo Schema",
+  "description": "Схема валидации информации о файлах",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "filename": {
+        "type": "string",
+        "description": "Имя файла"
+      },
+      "filepath": {
+        "type": "string",
+        "description": "Полный путь к файлу"
+      },
+      "size": {
+        "type": "integer",
+        "description": "Размер файла в байтах",
+        "minimum": 0
+      },
+      "created": {
+        "type": "string",
+        "format": "date-time",
+        "description": "Дата создания файла (ISO 8601)"
+      },
+      "modified": {
+        "type": "string",
+        "format": "date-time",
+        "description": "Дата последнего изменения файла (ISO 8601)"
+      }
+    },
+    "required": [
+      "filename",
+      "filepath",
+      "size",
+      "created",
+      "modified"
+    ],
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,18 @@
+[2026-04-07 18:06:51,218: C:\Users\rusma\VS_Project\Python_course_M_Dehgunov\Lesson#12_OS_with_files\os_with_files\script1.py: 71] File created: project_root\data\raw\english_utf16.txt with encoding utf-16
+[2026-04-07 18:06:51,218: C:\Users\rusma\VS_Project\Python_course_M_Dehgunov\Lesson#12_OS_with_files\os_with_files\script1.py: 71] File created: project_root\data\raw\russian_utf8.txt with encoding utf-8
+[2026-04-07 18:06:51,219: C:\Users\rusma\VS_Project\Python_course_M_Dehgunov\Lesson#12_OS_with_files\os_with_files\script1.py: 71] File created: project_root\data\raw\french_iso.txt with encoding iso-8859-1
+[2026-04-07 18:06:51,220: C:\Users\rusma\VS_Project\Python_course_M_Dehgunov\Lesson#12_OS_with_files\os_with_files\script1.py: 71] File created: project_root\data\raw\german_iso.txt with encoding ascii
+[2026-04-07 18:07:21,615: C:\Users\rusma\VS_Project\Python_course_M_Dehgunov\Lesson#12_OS_with_files\os_with_files\script2.py: 47] Detected encoding for english_utf16.txt: utf-16-le
+[2026-04-07 18:07:21,615: C:\Users\rusma\VS_Project\Python_course_M_Dehgunov\Lesson#12_OS_with_files\os_with_files\script2.py: 52] Read english_utf16.txt with encoding utf-16-le
+[2026-04-07 18:07:21,616: C:\Users\rusma\VS_Project\Python_course_M_Dehgunov\Lesson#12_OS_with_files\os_with_files\script2.py: 63] Processed file saved: project_root/data/processed/english_utf16_processed.txt
+[2026-04-07 18:07:21,616: C:\Users\rusma\VS_Project\Python_course_M_Dehgunov\Lesson#12_OS_with_files\os_with_files\script2.py: 47] Detected encoding for french_iso.txt: ascii
+[2026-04-07 18:07:21,617: C:\Users\rusma\VS_Project\Python_course_M_Dehgunov\Lesson#12_OS_with_files\os_with_files\script2.py: 52] Read french_iso.txt with encoding ascii
+[2026-04-07 18:07:21,618: C:\Users\rusma\VS_Project\Python_course_M_Dehgunov\Lesson#12_OS_with_files\os_with_files\script2.py: 63] Processed file saved: project_root/data/processed/french_iso_processed.txt
+[2026-04-07 18:07:21,618: C:\Users\rusma\VS_Project\Python_course_M_Dehgunov\Lesson#12_OS_with_files\os_with_files\script2.py: 47] Detected encoding for german_iso.txt: ascii
+[2026-04-07 18:07:21,618: C:\Users\rusma\VS_Project\Python_course_M_Dehgunov\Lesson#12_OS_with_files\os_with_files\script2.py: 52] Read german_iso.txt with encoding ascii
+[2026-04-07 18:07:21,619: C:\Users\rusma\VS_Project\Python_course_M_Dehgunov\Lesson#12_OS_with_files\os_with_files\script2.py: 63] Processed file saved: project_root/data/processed/german_iso_processed.txt
+[2026-04-07 18:07:21,619: C:\Users\rusma\VS_Project\Python_course_M_Dehgunov\Lesson#12_OS_with_files\os_with_files\script2.py: 47] Detected encoding for russian_utf8.txt: utf-8
+[2026-04-07 18:07:21,619: C:\Users\rusma\VS_Project\Python_course_M_Dehgunov\Lesson#12_OS_with_files\os_with_files\script2.py: 52] Read russian_utf8.txt with encoding utf-8
+[2026-04-07 18:07:21,620: C:\Users\rusma\VS_Project\Python_course_M_Dehgunov\Lesson#12_OS_with_files\os_with_files\script2.py: 63] Processed file saved: project_root/data/processed/russian_utf8_processed.txt
+[2026-04-07 18:07:21,620: C:\Users\rusma\VS_Project\Python_course_M_Dehgunov\Lesson#12_OS_with_files\os_with_files\script2.py: 79] Serialized processed data to JSON file: project_root/output/processed_data.json
+[2026-04-07 18:08:04,496: C:\Users\rusma\VS_Project\Python_course_M_Dehgunov\Lesson#12_OS_with_files\os_with_files\script3.py: 40] Backup created: project_root/backups/backup_20260407.zip

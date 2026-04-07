@@ -1,0 +1,30 @@
+[
+  {
+    "filename": "english_utf16_processed.txt",
+    "filepath": "C:\\Users\\rusma\\VS_Project\\Python_course_M_Dehgunov\\Lesson#12_OS_with_files\\os_with_files\\project_root\\data\\processed\\english_utf16_processed.txt",
+    "size": 29,
+    "created": "2026-04-07T18:07:21.615702",
+    "modified": "2026-04-07T18:07:21.615702"
+  },
+  {
+    "filename": "french_iso_processed.txt",
+    "filepath": "C:\\Users\\rusma\\VS_Project\\Python_course_M_Dehgunov\\Lesson#12_OS_with_files\\os_with_files\\project_root\\data\\processed\\french_iso_processed.txt",
+    "size": 27,
+    "created": "2026-04-07T18:07:21.617704",
+    "modified": "2026-04-07T18:07:21.617704"
+  },
+  {
+    "filename": "german_iso_processed.txt",
+    "filepath": "C:\\Users\\rusma\\VS_Project\\Python_course_M_Dehgunov\\Lesson#12_OS_with_files\\os_with_files\\project_root\\data\\processed\\german_iso_processed.txt",
+    "size": 27,
+    "created": "2026-04-07T18:07:21.618702",
+    "modified": "2026-04-07T18:07:21.619703"
+  },
+  {
+    "filename": "russian_utf8_processed.txt",
+    "filepath": "C:\\Users\\rusma\\VS_Project\\Python_course_M_Dehgunov\\Lesson#12_OS_with_files\\os_with_files\\project_root\\data\\processed\\russian_utf8_processed.txt",
+    "size": 52,
+    "created": "2026-04-07T18:07:21.619703",
+    "modified": "2026-04-07T18:07:21.620702"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "filename": "english_utf16.txt",
+  "original_text": "﻿This is some English text.",
+  "transformed_text": "﻿tHIS IS SOME eNGLISH TEXT.",
+  "file_size": 54,
+  "last_modified": 1775570811.2178202
+}
+{
+  "filename": "french_iso.txt",
+  "original_text": "Ceci est un texte francais.",
+  "transformed_text": "cECI EST UN TEXTE FRANCAIS.",
+  "file_size": 27,
+  "last_modified": 1775570811.2198226
+}
+{
+  "filename": "german_iso.txt",
+  "original_text": "Das ist ein deutscher Text.",
+  "transformed_text": "dAS IST EIN DEUTSCHER tEXT.",
+  "file_size": 27,
+  "last_modified": 1775570811.2198226
+}
+{
+  "filename": "russian_utf8.txt",
+  "original_text": "Это немного русского текста.",
+  "transformed_text": "эТО НЕМНОГО РУССКОГО ТЕКСТА.",
+  "file_size": 52,
+  "last_modified": 1775570811.2188196
+}
